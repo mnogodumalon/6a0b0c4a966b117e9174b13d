@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "test",
+      "app_id": "6a0b0c37fc32cbbaea0f084e",
+      "path": "/rest/apps/6a0b0c37fc32cbbaea0f084e/records",
+      "allowed_fields": [
+        "vorname",
+        "nachname",
+        "email",
+        "nachricht"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Test — Form"
+    }
+  ]
+}
